@@ -4,6 +4,7 @@ Specimen containers:
 - Validation of info on where vials are.  
 - Also need to know what kind of specimen so that the correct container is used.   
 - Link PAXgene to appropriate processes and follow it  
+
 Storage unit: associated with specific study. Box for a specific type of specimen.  
 Building a kit – collection packet?  
 Data entry – only allow appropriate containers to be used.  
