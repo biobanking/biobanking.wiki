@@ -1,4 +1,4 @@
-#Duke term: OBO Foundry term (ID)  #
+###Duke term: OBO Foundry term (ID)  #
 Sample: specimen (OBI_0100051)  
 Sample Set: human specimen set (OBI_0002080)  
 Sample Family: specimen family (OBI_0002077)  
