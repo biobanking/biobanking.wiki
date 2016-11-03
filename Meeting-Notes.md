@@ -1,0 +1,1 @@
+Weekly calls are held alternating with a focus on biobank issues and biobank consent issues.
