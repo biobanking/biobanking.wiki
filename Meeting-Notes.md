@@ -1,2 +1,2 @@
 Weekly calls are held alternating with a focus on biobank issues and biobank consent issues.
-A google doc has been used to capture notes from the biobank consent calls. As of Nov. 3, 2016, we are now using that doc to also capture biobank issues calls and is available for <a href="https://docs.google.com/document/d/14uYwoGOO2b_vAk3P00V8ei9Fpg_b1yhwK8XGeti7moM/edit#heading=h.es1vt4ggrrp4">viewing</a>.  
+A google doc has been used to capture notes from the biobank consent calls. As of Nov. 3, 2016, we are now using that doc to also capture biobank issues calls and is available for <a href="https://docs.google.com/document/d/14uYwoGOO2b_vAk3P00V8ei9Fpg_b1yhwK8XGeti7moM/edit#heading=h.4r4zhxlp6qs4">viewing</a>.  
