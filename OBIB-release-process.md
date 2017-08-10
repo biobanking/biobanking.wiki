@@ -9,11 +9,11 @@ The OBIB development OWL files are in biobanking/ontology repository under src. 
 3. Review the obib.owl
 
 4. Fix known issue
- * clean up multiple labels and definitions of IAO_0000115 (definition) (caused by imports, IAO:definition from different versions of IAO used by different ontologies)
+   * clean up multiple labels and definitions of IAO_0000115 (definition) (caused by imports, IAO:definition from different versions of IAO used by different ontologies)
 
 5. Edit ontology metadata in obib.owl 
- * Add ontology version IRI following OBO Foundry policy in the format: http://purl.obolibrary.org/obo/yyyy-mm-dd/obib.owl
- * Add any information associated with this release
+   * Add ontology version IRI following OBO Foundry policy in the format: http://purl.obolibrary.org/obo/yyyy-mm-dd/obib.owl
+   * Add any information associated with this release
 
 6. Go through Github release process
  .. Click 'release' at top menu bar at biobanking/ontology page (https://github.com/biobanking/ontology) or go to page: https://github.com/biobanking/ontology/releases 
