@@ -1,6 +1,4 @@
-### OBIB release process
-
-1. Merge development version of OBIB 
+1. *Merge development version of OBIB* 
 
 The OBIB development OWL files are in biobanking/ontology repository under src. Merged obi_dev.owl with all its imported OWL files. 
 
