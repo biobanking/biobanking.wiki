@@ -14,7 +14,7 @@
   * Click ['releases'](https://github.com/biobanking/ontology/releases) at top menu bar at [biobanking/ontology](https://github.com/biobanking/ontology) page  or go to page: https://github.com/biobanking/ontology/releases 
   * Click 'draft a new release' button on the release page
   * Fill the release associated information in the form 
-       * Provide the release date in the format YYYYMMDD as tag version (year(YYYY), month(MM) and day(DD) when the release file generated)
+       * Provide the release date in the format vYYYY-MM-DD as tag version (year(YYYY), month(MM) and day(DD) when the release file generated)
        * Provide release title
        * Provide release notes (can be edited later)
   * Check "This is a pre-release" when we consider it is a release candidate for review
